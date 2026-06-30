@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    .navbar {
+        width: 100%;
+        height: 100px;
+        background: grey;
+        text-align: center;
+        display: flex;
+       
+
+    }
+
+    .ul {
+        background: brown;
+        justify-content: space-around;
+        display: flex;
+        align-items: center;
+        padding: 10px 20px;
+    }
+
+    .list {
+        display: flex;
+        color: white;
+        list-style: none;
+        justify-content: space-around;
+        align-items: center;
+        padding: 10px 20px;
+    }
+
+    li {
+        margin-top: 30px;
+        padding: 10px 20px;
+
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: whitesmoke;
+    }
+
+    .navbar {
+        background-color: black;
+        color: white;
+        padding: 20px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .navbar input {
+        width: 300px;
+        padding: 10px;
+    }
+
+    .navbar button {
+        padding: 10px 20px;
+        background: orange;
+        border: none;
+        cursor: pointer;
+
+    }
+
+    .hero {
+        background: lightblue;
+        height: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+
+        
+    }
+
+    .products {
+        display: flex;
+        justify-content: space-evenly;
+        margin-top: 30px;
+    }
+
+    .card {
+        background: white;
+        width: 250px;
+        padding: 20px;
+        text-align: center;
+        border-radius: 10px;
+        box-shadow: 0 0 10px gray;
+    }
+
+    .card img {
+        width: 100px;
+    }
+
+    .card button {
+        margin-top: 10px;
+        padding: 10px;
+        background: orange;
+        border: none;
+        cursor: pointer;
+
+    }
+
+    footer {
+        background: #131921;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 30px;
+
+    }
+</style>
+
+<body>
+    <nav class="navbar">
+        <ul class="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="login.html">LOGIN</a></li>
+        </ul>
+    </nav>
+    <!-- Navbar -->
+    <div class="navbar">
+        <h2>Amazon</h2>
+        <input type="text" placebar="Search Amazon" placeholder="Search Amazon">
+        <button>Search</button>
+    </div>
+
+    <!-- Hero section -->
+    <div class="hero">
+        <h1>Welcome to Amazon</h1>
+    </div>
+
+    <div class="hero">
+        <h2>Discover Amazing Deals Every Day</h2>
+    </div>
+
+    <!-- Product Section -->
+    <div class="products">
+        <div class="card">
+            <img src="https://www.bing.com/th/id/OIP.e_kafCrQjiwQBzZHRzuRKAHaE8?w=536&h=270&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2"
+                alt="mobile">
+            <h3>Mobile</h3>
+            <p>₹19,999</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://www.bing.com/th/id/OIP.4YCSh-8kIRAktEijZmIuigHaHa?w=193&h=193&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2"
+                alt="Laptop">
+            <h3>Laptop</h3>
+            <p>₹49,999</p>
+            <button> Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://thfvnext.bing.com/th/id/OIP.JjcpExhYJsBDWPMpPKD_LAHaJB?w=156&h=190&c=7&r=0&o=7&cb=thfvnextfalcon2&dpr=1.3&pid=1.7&rm=3"
+                alt="Headphone">
+            <h3>Headphone</h3>
+            <p>₹1,999</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="data:image/webp;base64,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"
+                alt="sitcase">
+            <h3>Suitcase</h3>
+            <p>₹2,350</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="clone_kitchen appliences.jpg" alt=" Coffee Mug">
+            <h3>Coffee Mug</h3>
+            <p>₹299</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="atomit habits.jpg" alt="Atomit Habits Book">
+            <h3>Book</h3>
+            <p>₹249</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://www.manyavar.com/dw/image/v2/BJZV_PRD/on/demandware.static/-/Library-Sites-ManyavarSharedLibrary/default/dwb842682f/manyavar%20images%20m/51937/Mohey%20Apparel%20-%20Trending%20Indian%20Suit%20Styles%20for%20Women%20in%202024_blog%202%20copy.jpg"
+                alt="womens Suits">
+            <h3>Suits</h3>
+            <p>₹999</p>
+            <button>Add to Cart</button>
+
+
+
+
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>@ Amazon Clone 2026</p>
+        <p>Contact us at: info@amazonclone.com</p>
+        <p>All rights reserved.</p>
+        <p>Follow us on:
+            <a href="#">Facebook</a> |
+            <a href="#">Twitter</a> |
+            <a href="#">Instagram</a>
+    </footer>
+
+
+
+</body>
+
+</html>

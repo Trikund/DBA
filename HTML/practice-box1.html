@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creative Nested Blocks</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    font-family:'Segoe UI',sans-serif;
+    padding:40px;
+}
+
+/* Common Style */
+.box{
+    position:relative;
+    padding:25px;
+    border-radius:20px;
+    margin:15px;
+    backdrop-filter:blur(8px);
+    transition:all 0.4s ease;
+    overflow:hidden;
+}
+
+.box:hover{
+    transform:translateY(-4px) scale(1.01);
+}
+
+.box::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    border-radius:inherit;
+    padding:2px;
+    background:linear-gradient(135deg,#ffffff80,#ffffff20);
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite:xor;
+            mask-composite:exclude;
+}
+
+/* Labels */
+.label{
+    position:absolute;
+    top:12px;
+    right:18px;
+    color:white;
+    font-size:12px;
+    font-weight:600;
+    letter-spacing:1px;
+    text-transform:uppercase;
+}
+
+/* Levels */
+.level-1{
+    width:900px;
+    background:linear-gradient(135deg,#ff6b6b,#ff8e53);
+    box-shadow:0 20px 40px rgba(255,107,107,.35);
+}
+
+.level-2{
+    background:linear-gradient(135deg,#6a11cb,#2575fc);
+    box-shadow:0 15px 30px rgba(37,117,252,.35);
+}
+
+.level-3{
+    background:linear-gradient(135deg,#00c9ff,#92fe9d);
+    box-shadow:0 15px 30px rgba(0,201,255,.35);
+}
+
+.level-4{
+    background:linear-gradient(135deg,#f7971e,#ffd200);
+    box-shadow:0 15px 30px rgba(255,210,0,.35);
+}
+
+.level-5{
+    background:linear-gradient(135deg,#00f260,#0575e6);
+    min-height:140px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    box-shadow:0 15px 30px rgba(5,117,230,.35);
+}
+
+/* Text */
+.content{
+    color:white;
+    text-align:center;
+    font-size:18px;
+    font-weight:600;
+    text-shadow:0 2px 5px rgba(0,0,0,.2);
+}
+
+.sub-text{
+    margin-top:10px;
+    font-size:14px;
+    opacity:.9;
+}
+</style>
+</head>
+<body>
+
+<div class="box level-1">
+    <span class="label">Level 1</span>
+
+    <div class="box level-2">
+        <span class="label">Level 2</span>
+
+        <div class="box level-3">
+            <span class="label">Level 3</span>
+
+            <div class="box level-4">
+                <span class="label">Level 4</span>
+
+                <div class="box level-5">
+                    <span class="label">Level 5</span>
+
+                    <div class="content">
+                        🚀 Core Block
+                    </div>
+
+                    <div class="sub-text">
+                        5-Level Nested Structure
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

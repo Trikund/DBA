@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loader</title>
+</head>
+<style>
+    .loader{
+        border: 2px solid grey;
+        border-top: 4px black solid;
+        border-radius: 50%;
+        height: 200px;
+        width: 200px;
+        margin-left: 50%;
+        margin-top: 20%;
+        animation: spin 1s linear infinite;
+        background-color: aqua;
+    }
+     .loader2{
+        border: 2px solid grey;
+        border-top: 4px black solid;
+        border-radius: 10%;
+        height: 200px;
+        width: 200px;
+        margin-left: 50%;
+        margin-top: 0%;
+        animation: spin 0s linear infinite;
+        background-color: aqua;
+    }
+    @keyframes spin{
+        0% {transform: rotate(0deg);}
+        100% {transform: rotate(360deg); }
+    }
+</style>
+<body>
+    <div class="loader"></div>
+    <div class="loader2"></div>
+    
+</body>
+</html>
