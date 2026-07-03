@@ -82,6 +82,9 @@ for(i=0; i<9; i++){
     return sum
 }
 
+
+// // The forEach() method executes a provided function once for each array element.
+// // It takes a callback function as an argument, which is called for each element in the array.
 let num5=num.forEach((value, index, array) => {
 
 })
