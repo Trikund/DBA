@@ -20,8 +20,12 @@ let handleClick=document.getElementById("btn").addEventListener("click", ()=>{
         let dlt=document.createElement("button")
         dlt.innerHTML = "remove";
         dlt.addEventListener("click", ()=>{
-            li.remove()
+            li.remove();
+
+
         })
+
+        task.value = "";
 
         li.appendChild(complete)
         li.appendChild(dlt)
